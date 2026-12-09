@@ -5,23 +5,39 @@
  "blocos": [
   {
    "tipo": "titulo",
-   "texto": "CONHEÇA O SMART SPACE"
+   "texto": "Conheça o Smart Space"
   },
   {
    "tipo": "texto",
-   "texto": "O Smart Space nasce da necessidade de fomentar o empreendedorismo no ambiente acadêmico e de aproximar o Centro Universitário Cidade Verde das demandas reais do mercado, promovendo a inovação por meio da conexão entre estudantes, docentes e organizações. Para isso, é estruturado em três pilares fundamentais: economia criativa e sustentabilidade, inovação e novos negócios e desafios organizacionais."
+   "texto": "Descubra como transformar suas ideias em negócios inovadores."
   },
   {
    "tipo": "texto",
-   "texto": "A proposta do Smart Space é romper barreiras físicas e estimular a cultura da inovação e do empreendedorismo para todos os estudantes, incluindo aqueles da modalidade de ensino a distância, ampliando o acesso às oportunidades de formação prática e interação com o mercado de forma estratégica."
-  },
-  {
-   "tipo": "texto",
-   "texto": "O Centro Universitário Cidade Verde, com 20 anos de trajetória e sólida experiência na área educacional, reafirma por meio do Smart Space seu compromisso com a excelência acadêmica e com o desenvolvimento social e humano. Atualmente, a instituição impacta positivamente a formação de estudantes em todo o Brasil, contribuindo para a construção de profissionais éticos, inovadores e preparados para os desafios contemporâneos."
+   "texto": "Venha conhecer o Smart Space e tudo o que ele pode proporcionar para o seu futuro!"
   },
   {
    "tipo": "titulo",
-   "texto": "PILARES SMART SPACE"
+   "texto": "Sobre o Smart Space"
+  },
+  {
+   "tipo": "texto",
+   "texto": "O Smart Space é uma pré-incubadora de negócios criada para fomentar o empreendedorismo no ambiente acadêmico e aproximar o Centro Universitário Cidade Verde das demandas reais do mercado. Seu propósito é ajudar estudantes a tirar ideias do papel e transformá-las em soluções inovadoras, oferecendo oportunidades de capacitação, experimentação e troca com o ecossistema de inovação."
+  },
+  {
+   "tipo": "texto",
+   "texto": "Para isso, o Smart Space conecta estudantes, docentes e organizações e desenvolve suas iniciativas com base em três pilares fundamentais: economia criativa e sustentabilidade; inovação e novos negócios; e desafios organizacionais. Como pré-incubadora, estimula a identificação de oportunidades, a estruturação de propostas e a validação de soluções, preparando os participantes para avançar em suas jornadas empreendedoras."
+  },
+  {
+   "tipo": "texto",
+   "texto": "O objetivo é romper barreiras físicas e ampliar o acesso à cultura da inovação e do empreendedorismo para todos os estudantes, incluindo aqueles da modalidade de ensino a distância. Assim, o Smart Space promove formação prática e interação estratégica com o mercado, independentemente da localização dos participantes."
+  },
+  {
+   "tipo": "texto",
+   "texto": "Com 21 anos de trajetória e sólida experiência na área educacional, o Centro Universitário Cidade Verde reafirma, por meio do Smart Space, seu compromisso com a excelência acadêmica e com o desenvolvimento social e humano. A instituição impacta positivamente a formação de estudantes em todo o Brasil e contribui para a construção de profissionais éticos, inovadores e preparados para os desafios contemporâneos, além de incentivar o surgimento de novas iniciativas empreendedoras."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Pilares Smart Space"
   },
   {
    "tipo": "titulo",
@@ -53,15 +69,15 @@
   },
   {
    "tipo": "titulo",
-   "texto": "DESCUBRA MAIS"
+   "texto": "Descubra Mais"
   },
   {
    "tipo": "titulo",
-   "texto": "CONHEÇA NOSSOS PROJETOS"
+   "texto": "Conheça Nossos Projetos"
   },
   {
    "tipo": "titulo",
-   "texto": "PROJETOS ATIVOS"
+   "texto": "Projetos Ativos"
   },
   {
    "tipo": "titulo",
@@ -89,7 +105,7 @@
   },
   {
    "tipo": "titulo",
-   "texto": "PROJETOS REALIZADOS"
+   "texto": "Projetos Realizados"
   },
   {
    "tipo": "titulo",
@@ -169,7 +185,15 @@
   },
   {
    "tipo": "titulo",
-   "texto": "IDEATHON"
+   "texto": "Google Developer Groups (GDG) no Unicive"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Por que você aguenta 6 horas de jogo e não 40 minutos de estudo?"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Ideathon"
   },
   {
    "tipo": "texto",
@@ -190,10 +214,6 @@
   {
    "tipo": "titulo",
    "texto": "IDEATHON DA COCAMAR 2025"
-  },
-  {
-   "tipo": "titulo",
-   "texto": "DESAFIOS ORGANIZACIONAIS"
   },
   {
    "tipo": "texto",
@@ -261,7 +281,7 @@
   },
   {
    "tipo": "titulo",
-   "texto": "PRÊMIOS"
+   "texto": "Galeria de Prêmios"
   },
   {
    "tipo": "titulo",
@@ -278,7 +298,15 @@
   {
    "tipo": "titulo",
    "texto": "InovaWeek Maringá 2024"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "InovaMaringá 2026 Ideathon da Cocamar"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "InovaMaringá 2026 - AurΣon – App do nivelamento da matemática"
   }
  ],
- "sincronizado_em": "2026-12-09T03:37:04+00:00"
+ "sincronizado_em": "2026-12-09T20:25:09+00:00"
 }
