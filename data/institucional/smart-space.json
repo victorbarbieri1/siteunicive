@@ -217,7 +217,11 @@
   },
   {
    "tipo": "texto",
-   "texto": "Os Desafios Organizacionais são uma metodologia de aprendizagem criada pelo Smart Space – Unicive com o intuito de conectar acadêmicos da instituição às demandas reais de empresas e organizações. A partir das problemáticas apresentadas, os estudantes aplicam conhecimentos teóricos em situações concretas, desenvolvendo habilidades como trabalho em equipe, pensamento crítico, criatividade, comunicação, liderança e tomada de decisão. Dessa forma, os desafios organizacionais reafirmam o compromisso do Centro Universitário Cidade Verde com uma educação inovadora, prática e alinhada às transformações do mercado."
+   "texto": "Os Desafios Organizacionais são uma metodologia de aprendizagem criada pelo Smart Space – Unicive com o intuito de conectar acadêmicos da instituição às demandas reais de empresas e organizações. A partir das problemáticas apresentadas, os estudantes aplicam conhecimentos teóricos em situações concretas, desenvolvendo habilidades como trabalho em equipe, pensamento crítico, criatividade, comunicação, liderança e tomada de decisão."
+  },
+  {
+   "tipo": "texto",
+   "texto": "Dessa forma, os desafios organizacionais reafirmam o compromisso do Centro Universitário Cidade Verde com uma educação inovadora, prática e alinhada às transformações do mercado."
   },
   {
    "tipo": "titulo",
@@ -308,5 +312,5 @@
    "texto": "InovaMaringá 2026 - AurΣon – App do nivelamento da matemática"
   }
  ],
- "sincronizado_em": "2026-12-09T21:36:40+00:00"
+ "sincronizado_em": "2026-12-10T23:23:04+00:00"
 }
