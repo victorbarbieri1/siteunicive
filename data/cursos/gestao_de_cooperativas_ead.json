@@ -4,7 +4,7 @@
  "url": "https://unicive.com/courses/gestao_de_cooperativas_ead/",
  "titulo": "Gestão de Cooperativas",
  "publicado": "2023-06-28T17:46:45",
- "modificado": "2026-11-10T10:37:29",
+ "modificado": "2026-12-30T10:29:18",
  "centro": [
   "Centro de Ciências Sociais Aplicadas (CCSA)"
  ],
@@ -64,9 +64,9 @@
  },
  "coordenacao": [
   {
-   "nome": "Antônio Sanches",
-   "curriculo": "Mestre em desenvolvimento de tecnologia pelo Institutos Lactec/UFPR (2016), especialista em MBA executivo pela UEM (2004), e em tecnologias aplicadas ao ensino a distância pelo UniCV (2021), graduado em ciências contábeis pela UEM (2001), cursando a segunda graduação em Administração pelo UniCV. Experiência profissional de mais de 30 anos como executivo de compras e operações em empresas do ramo do vestuário, atuando há mais de 18 anos como professor de graduação e pós graduação.",
-   "lattes": null
+   "nome": "Luiz Paloschi",
+   "curriculo": "Doutor em Economia (UEM, 2021), mestre em Desenvolvimento Regional e Agronegócio (UNIOESTE, 2015), especialista em Tecnologias Aplicadas ao Ensino a Distância (UniCV, 2021), especialista em Economia do Meio Ambiente (UniCV, 2012), bacharel em Ciências Econômicas (UniCV, 2011). Professor na educação superior presencial desde 2014 e professor formador na educação superior EaD desde 2015. Curriculo Lattes: Veja Aqui",
+   "lattes": "http://lattes.cnpq.br/4651842507055574"
   }
  ],
  "investimento": {
@@ -89,6 +89,6 @@
   "Ter o Ensino Médio Completo"
  ],
  "imagem": "https://unicive.com/wp-content/uploads/2023/06/gestaocooperativas_grad_ead.webp",
- "sincronizado_em": "2026-12-29T15:19:57+00:00",
+ "sincronizado_em": "2026-12-30T13:56:57+00:00",
  "primeira_vez_visto": "2026-10-16T14:56:01+00:00"
 }

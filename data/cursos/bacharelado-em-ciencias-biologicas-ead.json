@@ -4,9 +4,9 @@
  "url": "https://unicive.com/courses/bacharelado-em-ciencias-biologicas-ead/",
  "titulo": "Ciências Biológicas",
  "publicado": "2025-11-06T18:22:30",
- "modificado": "2026-11-09T15:57:35",
+ "modificado": "2026-12-30T10:26:37",
  "centro": [
-  "Centro de Ciências Sociais Aplicadas (CCSA)"
+  "Centro de Ciências da Saúde (CCS)"
  ],
  "categorias": [],
  "tags": [
@@ -98,9 +98,9 @@
  },
  "coordenacao": [
   {
-   "nome": "Jéssica Pavão Antoniassi",
-   "curriculo": "Possui bacharelado (2012) e licenciatura (2017) em Química pela Universidade Estadual de Maringá, mestrado em Química pelo Programa de Pós-Graduação em Química da Universidade Estadual de Maringá (2015) com destaque para o tema de alimentos funcionais; e doutorado em Ensino de Ciências e Matemática pela Universidade Estadual de Maringá (2023) com ênfase em avaliação no Ensino de Ciências. Atualmente atua como docente do Centro Educacional Axia e no Centro Universitário Cidade Verde.Currículo Lattes: Veja Aqui",
-   "lattes": "http://lattes.cnpq.br/8009163278218939"
+   "nome": "Raíssa Bocchi Pedroso",
+   "curriculo": "Currículo resumido: Bacharel e Licenciada em Ciências Biológicas pela Universidade Estadual de Maringá (2003), e Bacharel em Biomedicina (2022) pela mesma instituição. Mestre (2006) e Doutora (2010) em Microbiologia pela Universidade Estadual de Londrina. Pós-doutorado pelos programas de Pós graduação em Ciências da Saúde (2010 a 2014; 2017 a 2018 e 2019 a 2022), Biociências e Fisiopatologia (2014) e Zootecnia (2014-2015) da Universidade Estadual de Maringá. Atualmente sou professora e pesquisadora no programa de Pós Graduação em Ciências da Saúde (PCS/UEM), professora no Centro Universitário Cidade Verde (UniCV) e coordenadora pedagógica do cluster de Saúde EAD (UniCV). Fui professora e orientadora no Programa de Residência Médica do Hospital Memorial Uningá (2022/2023). Professora para os cursos de saúde do Centro Universitário Ingá (Uningá) e professora para cursos de especialização em especialidades odontológicas. Possuo experiência nas áreas de microbiologia, biologia celular e molecular com ênfase em protozoologia, atuando nos seguintes temas: protozoologia de Tripanossomatideos, produtos naturais e sintéticos com atividade microbiológica e Leishmanioses. Atualmente atuo em trabalhos de epidemiologia e saúde humana assim como assuntos relacionados à pesquisa científica como metodologia de pesquisa científica, bioética, bioestatística entre outros. Link do currículo lattes: https://lattes.cnpq.br/0814951049502848",
+   "lattes": null
   }
  ],
  "investimento": {
@@ -115,6 +115,6 @@
  "documentos_necessarios": [],
  "requisitos": [],
  "imagem": "https://unicive.com/wp-content/uploads/2025/10/retrato-de-um-cientista-biologo-de-jaleco-branco-trabalhando-em-um-laboratorio-especializado-olhando-para-o-microscopio-analisando-folha-de-ogm-organica-scaled.jpg",
- "sincronizado_em": "2026-12-29T15:19:11+00:00",
+ "sincronizado_em": "2026-12-30T13:56:57+00:00",
  "primeira_vez_visto": "2026-10-16T14:52:25+00:00"
 }
