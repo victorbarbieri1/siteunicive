@@ -5,7 +5,7 @@
  "blocos": [
   {
    "tipo": "titulo",
-   "texto": "Saudações do Reitor"
+   "texto": "Saudações da Reitora"
   },
   {
    "tipo": "texto",
@@ -13,7 +13,7 @@
   },
   {
    "tipo": "texto",
-   "texto": "É com grande satisfação que damos as boas-vindas à comunidade acadêmica ao Centro Universitário Cidade Verde, carinhosamente conhecido como Unicive. Nossa instituição se destaca como um farol de conhecimento, comprometida com os mais elevados princípios humanos, um mundo mais justo, sustentável e a excelência do conhecimento."
+   "texto": "É com grande satisfação que damos as boas-vindas à comunidade acadêmica do Centro Universitário Cidade Verde (Unicive). Nossa instituição se destaca como um farol, comprometida com os mais elevados princípios humanos, um mundo mais justo, sustentável e a excelência do conhecimento."
   },
   {
    "tipo": "texto",
@@ -21,23 +21,27 @@
   },
   {
    "tipo": "texto",
-   "texto": "Nossa proposta pedagógica é ancorada na inovação, desafio e motivação, baseado em uma metodologia própria que entrelaça os saberes teóricos e os saberes práticos, visando preparar profissionais de sucesso. Os resultados dessa abordagem são visíveis, orgulhando-nos ao ver nossos ex-alunos deixarem sua marca única e transformadora no mundo do trabalho."
+   "texto": "Nosso propósito é claro e traduz aquilo em que acreditamos: Educação na vida real! Por isso, trabalhamos para oferecer uma formação conectada às necessidades do mundo contemporâneo, aproximando o conhecimento acadêmico dos desafios e das experiências do cotidiano e do mercado de trabalho."
   },
   {
    "tipo": "texto",
-   "texto": "Destacamo-nos na Educação Superior ao adotar Metodologias Ativas e o Sistema Seriado Modular, com seminários de integração ao final de cada semestre, representando um marco na educação brasileira."
+   "texto": "Nossa proposta pedagógica é baseada em uma metodologia própria que entrelaça os saberes teóricos e os saberes práticos. Os resultados dessa abordagem são visíveis, orgulhando-nos ao ver nossos ex-alunos deixarem sua marca única e transformadora no mundo do trabalho."
   },
   {
    "tipo": "texto",
-   "texto": "Para manter o padrão de excelência educacional, investimos em um corpo docente altamente qualificado, com experiência acadêmica e profissional, sendo 90% dos professores detentores de títulos de Mestres e Doutores."
+   "texto": "Destacamo-nos na Educação Superior ao adotar Metodologias Ativas e o Sistema Seriado Modular, com seminários de integração ao final de cada semestre, representando um marco na educação brasileira. Para manter o padrão de excelência educacional, investimos em um corpo docente altamente qualificado, com experiência acadêmica e profissional, sendo 90% dos professores detentores de títulos de Mestres e Doutores."
   },
   {
    "tipo": "texto",
-   "texto": "Estamos comprometidos em melhorar continuamente e contamos com sua valiosa contribuição. Não hesite em compartilhar suas opiniões, ideias e sugestões, pois é por meio desse diálogo que poderemos alcançar um patamar ainda mais elevado de qualidade de ensino e superar suas expectativas. Conte sempre com o Unicive!"
+   "texto": "Estamos comprometidos em melhorar continuamente e contamos com sua valiosa contribuição. Não hesite em compartilhar suas opiniões, ideias e sugestões, pois é por meio desse diálogo que poderemos alcançar um patamar ainda mais elevado de qualidade de ensino e superar suas expectativas."
   },
   {
    "tipo": "texto",
-   "texto": "Prof. José Carlos Barbieri Reitor reitoria@unicive.edu.br"
+   "texto": "Conte sempre com o Unicive!"
+  },
+  {
+   "tipo": "texto",
+   "texto": "Prof. Luzia Mitsue Yamashita Deliberador Reitora"
   },
   {
    "tipo": "titulo",
@@ -45,11 +49,19 @@
   },
   {
    "tipo": "titulo",
+   "texto": "Luzia Mitsue Yamashita Deliberador​"
+  },
+  {
+   "tipo": "texto",
+   "texto": "Reitora do Unicive"
+  },
+  {
+   "tipo": "titulo",
    "texto": "Hamilton Luiz Favero"
   },
   {
    "tipo": "texto",
-   "texto": "Presidente da Mantenedora e Diretor de Finanças e Controladoria"
+   "texto": "Presidente da Mantenedora e Vice-Reitor do Unicive e Vice-Presidente de Controladoria e Finanças da UME"
   },
   {
    "tipo": "titulo",
@@ -57,23 +69,15 @@
   },
   {
    "tipo": "texto",
-   "texto": "Vice-presidente da Mantenedora e Diretor de Operações Comerciais"
+   "texto": "Vice-Presidente de Operações Comerciais da UME"
   },
   {
    "tipo": "titulo",
-   "texto": "José Carlos Barbieri"
+   "texto": "Pedro Henrique Bortotti Favero"
   },
   {
    "tipo": "texto",
-   "texto": "Reitor e Diretor Administrativo"
-  },
-  {
-   "tipo": "titulo",
-   "texto": "Luzia Mitsue Yamashita Deliberador​"
-  },
-  {
-   "tipo": "texto",
-   "texto": "Vice-reitora e Diretora de Extensão Curricular, Estágio Obrigatório e Responsabilidade Social"
+   "texto": "Diretor de Controladoria e Finanças da UME"
   },
   {
    "tipo": "titulo",
@@ -108,5 +112,5 @@
    "texto": "Diretor de Tecnologia da Informação e Sistemas Educacionais"
   }
  ],
- "sincronizado_em": "2026-12-30T14:43:54+00:00"
+ "sincronizado_em": "2026-12-30T21:09:57+00:00"
 }
